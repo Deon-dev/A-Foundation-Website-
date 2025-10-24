@@ -1,0 +1,180 @@
+* {
+    box-sizing: border-box;
+}
+
+.bd-grad {
+   background: #ffffff;
+   background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.677) 100%, rgba(0, 0, 0, 0.425) 61%);
+}
+
+.subsec1-container {
+    width: 90%;
+}
+
+.card {
+    width: 300px;
+    height: 350px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 8px 0px rgba(0,0,0,0.3);
+    -webkit-box-shadow: 2px 3px 8px 0px rgba(0,0,0,0.3);
+    -moz-box-shadow: 2px 3px 8px 0px rgba(0,0,0,0.3);
+    /* background-color: brown; */
+}
+
+.card img {
+    width: 58px;
+    margin: 15px 0;
+}
+
+.card h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.subsec2-container {
+    /* background-color: blueviolet; */
+    color: white;
+    width: 900px;
+    height: 600px;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.story {
+    width: 28%;
+    height: 550px;
+}
+
+.story-container {
+    width: 90%;
+    height: 760px;
+}
+
+.text-content {
+    /* background-color: brown; */
+    width: 70%;
+}
+.image-con {
+    height: 400px;
+    margin-bottom: 10px;
+}
+
+.form-input {
+    width: 500px;
+    padding: 7px;
+    background-color: #ebebeb;
+}
+
+.form-input input {
+    width: 400px;
+    padding: 0px 5px;
+}
+
+.sub-section-container3 {
+    height: 470px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: brown;    (for seeing my work properly) */
+}
+
+.b-foot {
+    height: 370px;
+    width: 95%;
+}
+
+.sub-text {
+    background-color: rgba(0, 0, 0, 0.459);
+}
+
+.footer-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    /* padding: 20px; */
+}
+
+.footer-box div {
+    /* flex: 1 1 300px; */
+    text-align: left;
+}
+
+.footer-box h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.footer-contact a{
+    color: #99a1af;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.footer-box a:hover {
+    color: #fff;
+}
+
+.bio {
+    font-size: 20px;
+}
+
+ @keyframes scroll-left {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  .animate-scroll-left {
+    animation: scroll-left 15s linear infinite;
+    
+  }
+
+  /* pause on hover */
+    .animate-scroll-left:hover {
+    animation-play-state: paused;
+    }
+
+.portion {
+    width: 300px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.15) 2.4px 2.4px 3.2px;
+    /* box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px; */
+}
+
+.missions {
+    /* background-color: brown; */
+    padding: 20px;
+    height: 350px;
+    width: 480px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.missions h1 {
+    margin-bottom: 10px;
+}
+
+.founder-image {
+    height: 550px;
+}
+
+.blog {
+    width: 22%;
+    height: 500px;
+}
+
+.image {
+    height: 300px;
+    margin-bottom: 10px;
+}
+
+
