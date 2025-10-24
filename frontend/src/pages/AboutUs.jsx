@@ -1,5 +1,7 @@
-import React from 'react'
-import NavBar from '../components/NavBar'
+import React, { useEffect } from 'react'
+
+/* eslint-disable no-unused-vars */
+import { motion } from "framer-motion";
 import pic1 from '../assets/pic1.jpg'
 import pic2 from '../assets/pic2.jpg'
 import pic3 from '../assets/pic3.jpg'
@@ -16,19 +18,27 @@ import SubFooter from '../components/SubFooter'
 import Footer from '../components/Footer'
 
 const AboutUs = () => {
+    useEffect(() => {
+    document.title = "About Us | Inspired Foundation";
+  }, []);
+
   return (
     <>
         <section className=' h-[700px] flex items-end'>
 
             <div className='flex flex-col items-center gap-8 px-6 h-[600px]'>
-                <div className="text-center">
+                <motion.div 
+                    initial={{ opacity: 0, y: 50 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 1 }}
+                    className="text-center">
                     <h1 className="text-5xl md:text-7xl font-extrabold my-5">
                         Why We Care
                     </h1>
                     <p className="text-lg mx-auto text-gray-400">
                         A foundation built on love, hope, and the drive to make a difference.
                     </p>
-                </div>
+                </motion.div>
 
                 {/* Image Scroll Section */}
                 <div className="relative overflow-hidden w-full h-[450px] flex items-center">

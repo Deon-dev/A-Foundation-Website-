@@ -1,5 +1,7 @@
-import React from 'react'
-import NavBar from '../components/NavBar';  
+import React, { useEffect } from 'react'  
+
+/* eslint-disable no-unused-vars */
+import { motion } from "framer-motion";
 import Button from '../components/Button';
 import Footer from '../components/Footer';
 import SubFooter from '../components/SubFooter';
@@ -16,20 +18,28 @@ import "../assets/style.css"
 
 
 function Home() {
+    useEffect(() => {
+        document.title = "Home | Inspired Foundation";
+      }, []);
+
     return (
         <>
             <section className="hero-section h-screen bg-cover bg-center flex items-center justify-center text-white" style={{ backgroundImage: "url('/Hero.avif')"}}>
-                <div className='hero-center w-250 flex flex-col gap-5 mt-15'>
-                    <div className='headings mx-auto text-center font-bold '>
-                        <h1 className='text-7xl'>Empowering Children, <br />Inspiring Futures</h1>
-                    </div>
-                    <div className='text-container w-150 mx-auto '>
-                        <p className='text-center text-xl'>Join us in bringing hope and opportunity to children in need. Together, we can make a difference</p>
-                    </div>
-                    <div className='text-center flex justify-center'>
-                        <Button value='Donate' />
-                    </div>
-                </div>
+                <motion.div 
+                    initial={{ opacity: 0, y: 50 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 1 }}
+                    className='hero-center w-250 flex flex-col gap-5 mt-15'>
+                        <div className='headings mx-auto text-center font-bold '>
+                            <h1 className='text-7xl'>Empowering Children, <br />Inspiring Futures</h1>
+                        </div>
+                        <div className='text-container w-150 mx-auto '>
+                            <p className='text-center text-xl'>Join us in bringing hope and opportunity to children in need. Together, we can make a difference</p>
+                        </div>
+                        <div className='text-center flex justify-center'>
+                            <Button value='Donate' />
+                        </div>
+                </motion.div>
             </section>
 
             <section className="h-[780px] bg-[#e2f3e6] flex items-center py-[50px] px-[100px]">

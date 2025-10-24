@@ -1,4 +1,7 @@
-import React from 'react'
+import React, { useEffect } from 'react'
+
+/* eslint-disable no-unused-vars */
+import { motion } from "framer-motion";
 import Coolkids from '../assets/Cool kids.jpg'
 import HappyKids from '../assets/Happy kids.jpg'
 import Celebration from '../assets/Celebration.jpg'
@@ -9,17 +12,25 @@ import Footer from '../components/Footer'
 import SubFooter from '../components/SubFooter'
 
 const News = () => {
+    useEffect(() => {
+        document.title = "News & Stories | Inspired Foundation";
+      }, []);
+
   return (
     <>
         <section>
-            <div className="text-center mt-30">
+            <motion.div 
+                initial={{ opacity: 0, y: 50 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 1 }}
+                className="text-center mt-30">
                 <h1 className="text-7xl md:text-7xl font-bold mb-5">
                     Latest News & Stories
                 </h1>
                 <p className="text-lg mx-auto text-gray-400">
                     Discover the latest stories, updates, and insights from Inspired Foundation. <br /> From project milestones to heartwarming success stories, we bring you <br /> closer to the impact your support makes possible and the issues shaping <br /> our mission to help children thrive.
                 </p>
-            </div>
+            </motion.div>
 
             <div className='story-image flex flex-wrap justify-between mt-8 w-[80%] mx-auto'>
                 <div className='blog'>

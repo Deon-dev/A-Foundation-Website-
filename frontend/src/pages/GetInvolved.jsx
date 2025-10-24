@@ -1,4 +1,7 @@
-import React from 'react'
+import React, { useEffect } from 'react'
+
+/* eslint-disable no-unused-vars */
+import { motion } from "framer-motion";
 import Button from '../components/Button'
 import { FaCheckCircle } from "react-icons/fa";
 
@@ -7,17 +10,25 @@ import SubFooter from '../components/SubFooter';
 import Footer from '../components/Footer';
 
 const GetInvolved = () => {
+    useEffect(() => {
+        document.title = "Get Involved | Inspired Foundation";
+      }, []);
+
   return (
     <>
         <section>
-            <div className="text-center mt-30">
+            <motion.div 
+                initial={{ opacity: 0, y: 50 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 1 }}
+                className="text-center mt-30">
                 <h1 className="text-7xl md:text-7xl font-bold mb-5">
                     Partner With Us
                 </h1>
                 <p className="text-lg mx-auto text-gray-400">
                     Inspired Foundation’s work is made possible by a community of caring individuals, families, and organizations <br /> who believe that every child deserves a chance to thrive. Join us in bringing hope, <br />support, and opportunity to children in need. Whether you can donate, volunteer, or advocate,<br /> your involvement is invaluable.
                 </p>
-            </div>
+            </motion.div>
 
             <div className='bg-[#08512a] text-white flex items-center justify-between p-8 mt-8 w-[85%] h-[450px] mx-auto rounded-3xl'>
                 <div className='w-[40%]'>
